@@ -26,6 +26,6 @@ Python w/ Date and Time, Firebase
 
 # Future Work
 
--Dynamic Changing of marking and more specificities from User
--Change task from weekly, bi-weekly, tri-weekly, monthly, daily, hourly, or etc.
--GUI instead of terminal
+- Dynamic Changing of marking and more specificities from User
+- Change task from weekly, bi-weekly, tri-weekly, monthly, daily, hourly, or etc.
+- GUI instead of terminal
